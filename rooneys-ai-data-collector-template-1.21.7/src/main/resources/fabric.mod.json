@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "rooneys-ai-data-collector",
+	"version": "${version}",
+	"name": "Rooney's AI Training Data Collector",
+	"description": "Ever wondered what it takes to train an AI to play Minecraft? This mod is your chance to help! It secretly sends your gameplay data—like your position, what you're doing, and even screenshots—to a server. Every session you play helps train an AI to become the next Minecraft legend. It's all about contributing to a larger project and seeing what's possible. Join the grind and let's train a beast!",
+	"authors": [
+		"Rooney"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/rooneys-ai-data-collector/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.rooneysai.datacollector.RooneysAIDataCollector"
+		],
+		"client": [
+			"com.rooneysai.datacollector.RooneysAIDataCollectorClient"
+		]
+	},
+	"mixins": [
+		"rooneys-ai-data-collector.mixins.json",
+		{
+			"config": "rooneys-ai-data-collector.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.7",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
